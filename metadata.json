@@ -1,0 +1,6 @@
+{
+  "name": "Side-by-Side App Comparator",
+  "description": "A side-by-side comparison workspace for viewing and testing old and new application versions with viewport simulation, synchronized controls, and split layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
